@@ -11,7 +11,6 @@ void signal_func(int sig){
     case SIGINT:
         printf("\nCtrl + C press...\n");//如果是触发了ctrl+c而调用这个函数，就输入对应提示信息
         exit(0);
-        break;
     }
 }
 void test(){
